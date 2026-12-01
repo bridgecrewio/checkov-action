@@ -154,7 +154,7 @@ branding:
   color: 'purple'
 runs:
   using: 'docker'
-  image: 'docker://ghcr.io/bridgecrewio/checkov:3.4.12'
+  image: 'docker://ghcr.io/bridgecrewio/checkov:3.4.13'
   args:
     - ${{ inputs.file }}
     - ${{ inputs.directory }}
