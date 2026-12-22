@@ -155,6 +155,7 @@ branding:
 runs:
   using: 'docker'
   image: 'docker://ghcr.io/bridgecrewio/checkov:3.4.15'
+  entrypoint: /entrypoint.sh
   args:
     - ${{ inputs.file }}
     - ${{ inputs.directory }}
