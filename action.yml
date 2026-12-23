@@ -154,8 +154,7 @@ branding:
   color: 'purple'
 runs:
   using: 'docker'
-  image: 'docker://ghcr.io/bridgecrewio/checkov:3.4.15'
-  entrypoint: /entrypoint.sh
+  image: 'docker://ghcr.io/bridgecrewio/checkov:3.4.16'
   args:
     - ${{ inputs.file }}
     - ${{ inputs.directory }}
@@ -204,4 +203,5 @@ runs:
     BITBUCKET_APP_PASSWORD: ${{ inputs.bitbucket_app_password }}
     PRISMA_API_URL: ${{ inputs.prisma-api-url }}
     CKV_VALIDATE_SECRETS: ${{ inputs.ckv_validate_secrets }}
+  entrypoint: /entrypoint.sh
     
